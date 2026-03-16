@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Enquiry Chatbot - Response</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <h1>College Enquiry Chatbot - Response</h1>
+    {% if response %}
+    <div class="response">
+        {% for item in response %}
+        <p><strong>Category:</strong> {{ item['category'] }}</p>
+        <p><strong>Answer:</strong> {{ item['answer'] }}</p>
+        {% endfor %}
+    </div>
+    {% else %}
+    <p>No response found.</p>
+    {% endif %}
+</body>
+</html>

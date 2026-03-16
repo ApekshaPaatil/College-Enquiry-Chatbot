@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>edit form</title>
+  <style type="text/css">
+    .card {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-shadow: 0 15px 20px rgba(0, 0, 0, 0.1); /* Add shadow */
+}
+
+.form-group {
+  margin-bottom: 20px;
+  margin-right: 15px;
+}
+
+.form-control {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+/*  border-radius: 5px;*/
+}
+
+.btn-primary {
+  background-color: rgb(132, 79, 193);
+  color: #fff;
+  border: none;
+/*  border-radius: 5px;*/
+  padding: 10px 20px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.btn-primary:hover {
+  background-color: #0056b3;
+}
+
+  </style>
+</head>
+<body>
+  <div class="card card-body">
+        <form action="/update_category/{{category[0]}}" method="POST">
+          <div class="form-group">
+            <input type="text" class="form-control" name="id" value="{{category[0]}}" placeholder="id" >
+          </div>
+          <div class="form-group">
+            <input type="text" class="form-control" name="category" value="{{category[1]}}" placeholder="Category">
+          </div>
+          <div class="form-group">
+            <textarea class="form-control" name="answer" placeholder="Response" style="font-family: Arial;  height: 120px;">{{category[2]}}</textarea>
+          </div>
+          <button class="btn btn-primary btn-block">
+            Save 
+          </button>
+          <a href="{{url_for('category')}} " class="btn btn-primary btn-block" style="margin-left: 230px;">
+            Back 
+          </a>
+        </form>
+      </div>
+</body>
+</html>

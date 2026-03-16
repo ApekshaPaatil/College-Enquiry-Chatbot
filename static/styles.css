@@ -1,0 +1,105 @@
+body {
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+}
+
+.chat-container {
+    max-width: 75%;
+    margin: 5px auto;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    overflow: hidden;
+    margin-left: 300px; 
+    padding: 15px 15px;
+}
+.chat-box {
+    height: 450px;
+    overflow-y: scroll;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+input[type="text"] {
+    width: calc(100% - 70px);
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+
+.input-container {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+}
+
+.chat-input {
+    flex: 1;
+    padding: 5px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    height: 30px;
+    font-size: 18px;
+}
+
+.send-button {
+    padding: 15px 25px;
+    margin-left: 10px;
+    border: none;
+    border-radius: 20px;
+    background-color: #007bff;
+    color: #fff;
+    cursor: pointer;
+}
+
+.send-button:hover {
+    background-color: #0056b3;
+}
+.message {
+    padding: 8px;
+    margin-bottom: 5px;
+    border-radius: 5px;
+    word-wrap: break-word;
+    clear: both;
+}
+
+.user {
+    padding: 10px;
+    text-align: right;
+    background-color: #DCF8C6;
+    float: right;
+}
+
+.bot {
+    padding: 10px;
+    text-align: left;
+    background-color: #E5E5EA;
+    float: left;
+}
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 200px;
+    height: 100%;
+    background-color: #333;
+    padding: 30px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5); /* Add shadow for depth effect */
+    z-index: 1000; /* Ensure sidebar appears above other content */
+}
+
+.sidebar-item {
+    padding: 10px;
+    display: block;
+    color: white;
+    text-decoration: none;
+    margin-bottom: 10px;
+    transition: color 0.3s ease; /* Smooth color transition on hover */
+}
+
+.sidebar-item:hover {
+    color: #fff; /* Change text color on hover */
+    background-color: #007bff; /* Change background color on hover */
+    border-radius: 5px; /* Add rounded corners on hover */
+}

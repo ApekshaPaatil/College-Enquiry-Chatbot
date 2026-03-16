@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>edit profile</title>
+
+<style>
+    .container {
+    max-width: 500px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    h1 {
+        text-align: center;
+        margin-bottom: 30px;
+    }
+    th{
+        text-align: left;
+        padding: 8px;
+    }
+    td {
+        padding: 8px; /* Adjust cell padding as needed */
+    }
+
+    /* Spacing between rows */
+    tr + tr {
+        margin-top: 20px;
+    }
+    .btn-primary {
+      background-color: rgb(132, 79, 193);
+      color: #fff;
+      border: none;
+    /*  border-radius: 5px;*/
+      padding: 10px 20px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    .btn-primary:hover {
+      background-color: #0056b3;
+    }
+</style>
+</head>
+<body>
+  <div class="container">
+        <h2>User Profile</h2>
+        <form  action="/update/{{data[0]}}" method="POST" class="profile-form">    
+            <table>
+                
+                    <tr>
+                        <th><label for="username">Username:</label></th>
+                        <td><input type="text" id="username" name="username" value="{{data[0]}}" required></td>
+                    </tr>
+                
+
+                
+                    <tr>
+                        <th><label for="email">Email:</label></th>
+                        <td><input type="email" id="email" name="email" value="{{data[1]}}" required></td>
+                    </tr>
+                
+
+                
+                    <tr>
+                        <th><label for="phone">Phone:</label></th>
+                        <td><input type="text" id="phone" name="phone" value="{{data[2]}}" required></td>
+                    </tr>
+                
+
+                
+                     <tr>
+                        <th><label for="address">Address:</label></th>
+                        <td><input type="text" id="address" name="address" value="{{data[3]}}" required></td>
+                    </tr>
+                
+
+                
+                    <tr>
+                        <th><label for="password">Password:</label></th>
+                        <td><input type="password" id="password" name="password"  value="{{data[4]}}" required></td>
+                    </tr>
+                
+
+                
+                    <tr>    
+                        <th><label for="intr_course">Interested Course:</label></th>
+                        <td><input type="text" id="intr_course" name="intr_course" value="{{data[6]}}"></td>
+                    </tr>
+                
+
+                
+                    <tr>    
+                       <th> <label for="pre_degree">Previous Degree:</label></th>
+                        <td><input type="text" id="pre_degree" name="pre_degree" value="{{data[7]}}"></td>
+
+                    </tr>
+                
+
+                
+                    <tr>    
+                        <th><label for="previous_colg">Previous College:</label></th>
+                        <td><input type="text" id="previous_colg" name="previous_colg" value="{{data[8]}}"></td>
+                    </tr>
+                
+
+                
+                    <tr>
+                        <th><label for="cgpa">CGPA:</label></th>
+                        <td><input type="text" id="cgpa" name="cgpa" value="{{data[9]}}"></td>
+                    </tr>
+                
+                </table><br>
+                <button class="btn btn-primary btn-block"> Save </button>
+                <a href="{{url_for('index')}} " class="btn btn-primary btn-block" style="margin-left: 230px;">Back</a>
+        </form>
+    </div>
+</body></html>

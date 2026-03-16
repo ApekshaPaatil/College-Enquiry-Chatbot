@@ -1,0 +1,61 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chatbot</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="navigation">
+        <a href="#" class="nav-item">Home</a>
+        <a href="#" class="nav-item">Profile</a>
+        <a href="#" class="nav-item">Start Chat</a>
+        <a href="#" class="nav-item">Sign Out</a>
+        <a href="#" class="nav-item">Feedback</a>
+    </div>
+    <div class="chat-container">
+        <div class="chat-box" id="chat-box">
+        </div>
+        <input type="text" id="user-input" placeholder="Type a message...">
+        <button id="send-btn">Send</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+ -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chatbox UI</title>
+    <link rel="stylesheet" href="static/chat/styles.css">
+</head>
+<body>
+    <div class="sidebar">
+        <a href="#" class="sidebar-item">Home</a>
+        <a href="#" class="sidebar-item">Profile</a>
+        <a href="#" class="sidebar-item">Sign Out</a>
+        <a href="#" class="sidebar-item">Feedback</a>
+    </div>
+    <div class="chat-container">
+        <!-- <div class="chat-header">How can I Help You Today!</div> -->
+        <div class="chat-messages" id="chat-messages">
+            <!-- Messages will be appended here -->
+        </div>
+        <form id="chat-form" method="POST">
+            <div class="chat-input">
+                <input type="text" id="user-input" name="user_input" placeholder="Input message here">
+                <button id="send-btn" type="submit">Send</button>
+            </div>
+        </form>
+    </div>
+    <script src="static/chat/script.js"></script>
+</body>
+</html>
+
+
+
